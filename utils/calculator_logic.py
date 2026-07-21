@@ -1,6 +1,6 @@
 def calculate_loan_repayment(
     loan_amount: float,
-    annual_rate: float,
+    interest_rate: float,
     years: int,
     months: int,
 ) -> tuple[float, float, float]:
@@ -15,7 +15,7 @@ def calculate_loan_repayment(
 
     total_months = (years * 12) + months
 
-    monthly_rate = annual_rate / 100 / 12
+    monthly_rate = interest_rate / 100 / 12
 
     if monthly_rate == 0:
         monthly_payment = loan_amount / total_months

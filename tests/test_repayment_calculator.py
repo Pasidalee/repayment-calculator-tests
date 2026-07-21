@@ -43,12 +43,11 @@ def test_valid_repayment_calculation(
     repayment_calculator: RepaymentCalculatorPage,
     case: dict[str, str],
 ):
-    case = VALID_REPAYMENT_CASES[0]
 
     expected_monthly, expected_total, expected_interest = (
         calculate_loan_repayment(
             loan_amount=float(case["loan_amount"]),
-            annual_rate=float(case["interest_rate"]),
+            interest_rate=float(case["interest_rate"]),
             years=int(case["loan_term_years"]),
             months=int(case["loan_term_months"]),
         )
@@ -103,7 +102,7 @@ def test_zero_interest_rate(
     expected_monthly, expected_total, expected_interest = (
         calculate_loan_repayment(
             loan_amount=float(case["loan_amount"]),
-            annual_rate=float(case["interest_rate"]),
+            interest_rate=float(case["interest_rate"]),
             years=int(case["loan_term_years"]),
             months=int(case["loan_term_months"]),
         )
