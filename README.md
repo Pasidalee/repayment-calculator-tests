@@ -34,17 +34,6 @@ repayment-calculator-tests/
 └── README.md
 ```
 
-## Test Approach
-
-The framework follows the **Page Object Model (POM)** design pattern.
-
-Key design decisions:
-
-- Page locators and browser interactions are separated from test cases.
-- Test data is maintained separately from test implementation.
-- Common setup is handled using Pytest fixtures.
-- Expected repayment values are calculated independently and compared with application results.
-
 ## Test Coverage
 
 The test suite covers fixed-term repayment scenarios with:
@@ -93,7 +82,7 @@ Navigate to the project directory:
 cd repayment-calculator-tests
 ```
 
-### 2. Create a virtual environment (optional but recommended)
+### 2. Create a virtual environment
 
 ```bash
 python -m venv venv
