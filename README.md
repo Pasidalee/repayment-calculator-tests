@@ -73,7 +73,7 @@ python --version
 ### 1. Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Pasidalee/repayment-calculator-tests.git
 ```
 
 Navigate to the project directory:
@@ -120,16 +120,4 @@ Run all tests:
 
 ```bash
 pytest
-```
-
-Run tests with detailed output:
-
-```bash
-pytest -v
-```
-
-Run a specific test file:
-
-```bash
-pytest tests/test_repayment_calculator.py -v
 ```
